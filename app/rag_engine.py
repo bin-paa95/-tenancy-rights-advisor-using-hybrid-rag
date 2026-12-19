@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 load_dotenv(ROOT / ".env")
 
-DB_PATH = ROOT / "Tenancy_qdrant.db"
+DB_PATH = ROOT / "qdrant_db"
 
 COLLECTION = "tenancy_act_hybrid"
 
