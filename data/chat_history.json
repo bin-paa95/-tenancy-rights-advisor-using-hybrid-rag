@@ -1,0 +1,716 @@
+[
+    {
+        "id": "36ebf5ed-125b-47c5-9ced-0050b02b5f81",
+        "title": "What are the responsibilities of a landlord?",
+        "date": "2026-12-18 17:28:40",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "What are the responsibilities of a landlord?",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "Based on the retrieved context from the Model Tenancy Act, 2021, the responsibilities of a landlord (from a tenant's perspective regarding maintenance and repairs) include the following:\n\n* **Structural Repairs:** Handling structural repairs, except for those made necessary by damage caused by the tenant (Part A, Responsibilities of the Landlord).\n* **Painting and Whitewashing:** Whitewashing of walls and painting of doors and windows (Part A, Responsibilities of the Landlord).\n* **Plumbing:** Changing and plumbing pipes when necessary (Part A, Responsibilities of the Landlord).\n* **Electrical Wiring:** Maintaining internal and external electrical wiring and related maintenance when necessary (Part A, Responsibilities of the Landlord).\n\n*Please note that the Model Tenancy Act is a model framework, and its applicability depends on its adoption by the relevant State or Union Territory.*",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 19. ( 1 ) the duties of the property manager shall include the following, namely : - - ( a ) to collect rent against receipt ; ( b ) to do essential repairs on behalf of the landlord ; ( c ) to inspect the premises from time to time ; ( d ) to give notices to tenant for - - ( i ) proper maintenance of the premises ; ( ii ) delay in payment of rent ; ( iii ) revision of rent ; ( iv ) vacation of premises ; ( v ) renewal of tenancy ; ( e ) help in resolution of disputes among tenants and between landlord and tenant ; duties of property manager and consequences of violation of duties. ( f ) any other matters relating to tenancy to be acted upon only on the instructions of the landlord. ( 2 ) where the property manager acts, in contravention of the provisions of sub - section ( 1 ) or against the instructions of the landlord, the rent "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "part a : responsibilities of the landlord 1. structural repairs except those necessitated by damage caused by the tenant. 2. whitewashing of walls and painting of doors and windows. 3. changing and plumbing pipes when necessary. 4. internal and external electrical wiring and related maintenance when necessary."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy tenancy agreement. ( a ) provide a unique identification number to the parties ; and ( b ) upload details of the tenancy agreement on its website in local vernacular language or the language of the state / union territory, within seven working days from the date of receipt of such information, in such manner along with such documents as it may deem fit. ( 5 ) the terms of authorisation of the property manager, if any, by the landlord to deal with the tenant shall be such as agreed to by the landlord and tenant in that behalf in the tenancy agreement. ( 6 ) the information provided under sub - section ( 1 ) and sub - section ( 2 ) shall be conclusive proof of the facts relating to tenancy and matters connected therewith, and in the absence of any statement of information, the landlord and the tenant shall not be entitled to any relief under the provisions of this act. 5"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 16. during the subsistence of tenancy, the tenant shall - - ( a ) not intentionally or negligently damage the premises or permit such damage ; ( b ) inform in writing the landlord of any damage ; ( c ) take reasonable care of the premises and its contents including fitting and fixtures and keep it reasonably habitable having regard to its condition at the commencement of tenancy and the normal incidence of living. 17. ( 1 ) every landlord or the property manager may enter the premises let out on rent after serving a notice, in writing or through electronic mode, to the tenant at least twenty four hours before the time of entry under the following circumstances, namely : - - ( a ) to carry out repairs or replacement or to do or to get work done in the premises ; or ( b ) to carry out an inspection of the premises for the purpose of "
+                    }
+                ],
+                "language": "English",
+                "question": "What are the responsibilities of a landlord?"
+            }
+        ]
+    },
+    {
+        "id": "13f2506f-05fa-4c56-a6cc-131dbf1e13a9",
+        "title": "What are my responsibilities as a landlord?",
+        "role": "Landlord",
+        "language": "English",
+        "updated_at": "19-12-2026 06:56 AM",
+        "messages": [
+            {
+                "role": "user",
+                "content": "What are my responsibilities as a landlord?",
+                "timestamp": "2026-12-19T06:56:11.914357"
+            },
+            {
+                "role": "assistant",
+                "content": "An error occurred while processing your question. Please check the RAG backend and try again.",
+                "question": "What are my responsibilities as a landlord?",
+                "sources": [],
+                "timestamp": "2026-12-19T06:56:13.851504"
+            }
+        ]
+    },
+    {
+        "id": "20c6f716-20bd-43f5-b8c7-418edf5603aa",
+        "title": "How much security deposit can a landlord collect?",
+        "date": "2026-12-19 07:09:07",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "How much security deposit can a landlord collect?",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* Chapter III (Rent) and Section 11(1) (Security deposit)\n\n### 2. Explanation\nUnder the Model Tenancy Act, 2021, the security deposit you pay in advance to the landlord is decided through mutual agreement in your tenancy agreement. However, the Act sets clear maximum limits on this amount depending on the type of property you are renting:\n* For **residential premises**, the security deposit cannot exceed **two months' rent**.\n* For **non-residential premises**, the security deposit cannot exceed **six months' rent**.\n\nAdditionally, the Act states that your security deposit must be refunded to you on the date you hand over the vacant possession of the property back to the landlord, after making any necessary deductions for dues or liabilities you may owe.\n\n### 3. What This Means for You\n* **Financial Protection:** Landlords cannot legally demand excessive advance deposits (like 6 to 10 months of rent for a house). You are protected from paying more than two months of rent as a security deposit for a residential home.\n* **Refund Rights:** When you vacate the premises and hand it back to the landlord, you are entitled to get your security deposit refunded on that exact day, provided any pending tenant liabilities are properly deducted.\n\n### 4. Important Note\nPlease remember that the Model Tenancy Act is only a model framework. Its actual applicability depends entirely on whether it has been formally adopted and brought into force by the relevant State Government or Union Territory Administration through a notification in the official gazette.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iii rent ( a ) not exceed two months rent, in case of residential premises ; and ( b ) not exceed six months rent, in case of non - residential premises. ( 2 ) the security deposit shall be refunded to the tenant on the date of taking over vacant possession of the premises from the tenant, after making due deduction of any liability of the tenant."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter i preliminary 1. ( 1 ) this act may be called the ( name of state / union territory ) tenancy act, 2020. ( 2 ) it extends to the whole of the state / union territory of ( name of state / union territory ) : ( 3 ) it shall come into force on such date as the state government / union territory administration may, by notification in the official gazette, appoint and different dates may be appointed for different provisions of this act. short title, extent and commencement. 2. in this act, unless the context otherwise requires, - - definitions. ( a ) \" landlord \", whether called landowner or lessor or by any other name, means a person who receives or is entitled to receive, the rent of any premises, on his own account, if the premises were let to a tenant, and shall include - - ( i ) his successor - in - interest ; and ( ii ) a trustee or guardian or receiver receiving rent for any p"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. original tenancy agreement to be retained by landlord and tenant. 13. rent and other charges payable and receipt for payment thereof. 14. deposit of rent with rent authority. 15. repair and maintenance of property. 16. tenant to look after premises. 17. entry into premises. 18. information as to property manager. 19. duties of property manager and consequences of violation. 20. withholding essential supply or service."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "revised rent and other charges payable by the tenant and also fix the date from which such revised rent becomes payable. 11. ( 1 ) the security deposit to be paid by the tenant in advance shall be such as may be agreed upon between the landlord and the tenant in the tenancy agreement, which shall - - revision of rent. rent authority to determine the revised rent in case of dispute. security deposit."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant provided that if the cost for such repairs exceed the security deposit, the tenant shall be liable to pay the excess cost including the security deposit so deducted to the landlord within a period of one month of the issue of notice by the landlord in that regard. ( 4 ) in case the landlord refuses to carry out the repairs referred to in sub - section ( 1 ) or sub - section ( 2 ), the tenant may carry out such repairs and deduct the expenditure incurred towards the same from the rent to be paid for the succeeding months : provided that in no case the deduction from rent in any one month shall exceed fifty per cent of the agreed rent for a month. ( 5 ) where the premises is uninhabitable without the repairs and the landlord refuses to carry out the required repairs, after being called upon by the tenant in writing to do so, the tena"
+                    }
+                ],
+                "language": "English",
+                "question": "How much security deposit can a landlord collect?"
+            },
+            {
+                "role": "user",
+                "content": "Explain rental agreements and their importance under the Model Tenancy Act, 2021.",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* Chapter II, Section 5 (1)\n* Chapter IV, Section 12 (Original tenancy agreement to be retained by landlord and tenant)\n\n### 2. Explanation\nUnder the Model Tenancy Act, 2021, every tenancy that begins after the commencement of the Act must be valid for a specific period. This period must be agreed upon between you (the tenant) and the landlord, and it must be clearly specified in the tenancy agreement (Section 5, sub-section 1). Furthermore, the original copy of this tenancy agreement must be retained by both you and the landlord (Section 12). \n\n*(Note: While the provided context mentions the requirement of a tenancy agreement and its retention, detailed provisions regarding the exact registration procedures or clauses required inside the agreement are not available in the retrieved text.)*\n\n### 3. What This Means for You\n* **Clarity on Duration:** You are entitled to have a clear, agreed-upon duration for your tenancy explicitly written in your agreement.\n* **Your Copy:** Make sure you receive and safely keep your original copy of the tenancy agreement, as the law requires both parties to retain it. \n* **Sub-letting Rule:** If you ever wish to sub-let the whole or part of the premises, or transfer/assign your rights, you cannot do so without entering into a supplementary agreement to the existing tenancy agreement (Chapter II, Section 7).\n\n### 4. Important Note\nThe Model Tenancy Act, 2021 is only a model framework. Its actual applicability and enforcement depend entirely on whether it has been formally adopted by your specific State or Union Territory.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. original tenancy agreement to be retained by landlord and tenant. 13. rent and other charges payable and receipt for payment thereof. 14. deposit of rent with rent authority. 15. repair and maintenance of property. 16. tenant to look after premises. 17. entry into premises. 18. information as to property manager. 19. duties of property manager and consequences of violation. 20. withholding essential supply or service."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "division of maintenance responsibility between the landlord and the tenants unless otherwise agreed in the tenancy agreement, the landlord shall be responsible for repairs relating to matters falling under part a and the tenant shall be responsible for matters falling under part b."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 19. ( 1 ) the duties of the property manager shall include the following, namely : - - ( a ) to collect rent against receipt ; ( b ) to do essential repairs on behalf of the landlord ; ( c ) to inspect the premises from time to time ; ( d ) to give notices to tenant for - - ( i ) proper maintenance of the premises ; ( ii ) delay in payment of rent ; ( iii ) revision of rent ; ( iv ) vacation of premises ; ( v ) renewal of tenancy ; ( e ) help in resolution of disputes among tenants and between landlord and tenant ; duties of property manager and consequences of violation of duties. ( f ) any other matters relating to tenancy to be acted upon only on the instructions of the landlord. ( 2 ) where the property manager acts, in contravention of the provisions of sub - section ( 1 ) or against the instructions of the landlord, the rent "
+                    }
+                ],
+                "language": "English",
+                "question": "Explain rental agreements and their importance under the Model Tenancy Act, 2021."
+            }
+        ]
+    },
+    {
+        "id": "601d659f-c24c-4991-989b-76df5d06c5fb",
+        "title": "Under what conditions can my landlord evict me?",
+        "date": "2026-12-19 07:17:13",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "Under what conditions can my landlord evict me?",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* Chapter V, Section 21: Eviction and recovery of possession of premises by landlord\n* Chapter V, Section 22: Eviction and recovery of possession of premises in case of death of landlord (mentioned in table of contents/chapter headings)\n\n### 2. Explanation\nUnder the provided context, as a tenant, you generally cannot be evicted during the continuance of your tenancy agreement unless both you and your landlord agree to it in writing, or it is done in accordance with specific legal provisions (such as Section 22 or under Chapter V). \n\nThe Rent Court may order your eviction and the recovery of possession by the landlord based on specific grounds. For example, eviction can be sought if:\n* You do not agree to pay the rent payable under Section 8.\n* You fail to pay arrears of rent and other charges in full (as specified in Section 13, sub-section (1)) for two consecutive months, along with any delayed payment interest specified in the tenancy agreement, within one month.\n* Other grounds mentioned in the context include misuse of the premises (such as encroachment, public nuisance, causing property damage, illegal/immoral purposes) or when the landlord needs the property to carry out necessary repairs, construction, rebuilding, additions, alterations, or demolition that cannot be done while you are living there. \n* There are also special provisions regarding vacant land if the landlord intends to erect a building according to municipal bye-laws.\n\nAdditionally, if your fixed-term tenancy ends and you fail to vacate or do not renew it, you will be required to pay an enhanced rent. However, if your tenancy ends during a disastrous event of force majeure affecting your locality, you can request to continue in possession for up to one month from when such an event ceases.\n\n### 3. What This Means for You\nAs a tenant, you have strong protections against sudden eviction while your tenancy agreement is active. To protect yourself:\n* Always pay your rent and other charges on time to avoid falling behind for two consecutive months.\n* Keep your use of the property lawful and avoid actions that could be categorized as a public nuisance, property damage, or misuse.\n* If your fixed-term tenancy expires, make sure to either renew it properly with your landlord or vacate on time to avoid paying enhanced rent or facing legal recovery proceedings.\n* In case of emergencies like a force majeure event affecting your locality when your term expires, you can formally request to stay for up to one additional month.\n\n### 4. Important Note\nPlease remember that the Model Tenancy Act, 2021 is a model framework. Its actual applicability and enforcement depend entirely on whether it has been formally adopted by your specific State or Union Territory.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter v eviction and recovery of possession of premises by landlord 21. ( 1 ) a tenant shall not be evicted during the continuance of tenancy agreement unless otherwise agreed to in writing by the landlord and tenant, except in accordance with the provisions of sub - 4 of 1882 section ( 2 ) or in accordance with the provisions of section 22. ( 2 ) the rent court may, on an application made to it by the landlord in such manner as may be prescribed, make an order for eviction and recovery of possession of the premises on one or more of the following grounds, namely : - ( a ) that the tenant does not agree to pay the rent payable under section 8 ; ( b ) that the tenant has not paid the arrears of rent and other charges payable in full as specified in sub - section ( 1 ) of section 13 for two consecutive months, including interest for delayed payment as may be specified in the tenancy agre"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy ( 2 ) the tenant may request the landlord for renewal or extension of the tenancy, within the period agreed to in the tenancy agreement, and if agreeable to the landlord, may enter into a new tenancy agreement with the landlord on mutually agreed terms and conditions. ( 3 ) where a tenancy for a fixed term ends and has not been renewed or the tenant fails to vacate the premises at the end of such tenancy, then such tenant shall be liable to pay an enhanced rent to the landlord as provided in section 23. provided that notwithstanding anything contained in this section, if the term of tenancy expires at a time when the locality where the premises let out on rent is situated is affected by any disastrous event of force majeure, then, subject to requisition by the tenant, the landlord shall allow the tenant to continue in possession of the said premises till a period of on"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter v eviction and recovery of possession of premises by landlord explanation. - - for the purposes of this clause, \" misuse of premises \" means encroachment of additional space by the tenant or use of premises which causes public nuisance or causes damage to the property or is detrimental to the interest of the landlord or for immoral or illegal purposes ; ( e ) where it is necessary for the landlord to carry out any repair or construction or rebuilding or addition or alteration or demolition in respect of the premises or any part thereof, which is not possible to be carried out without the premises being vacated : provided that after such repair, construction, rebuilding, addition or alteration, the tenant may be allowed to reoccupy the premises only when it has been mutually agreed to between the landlord and the tenant and a new tenancy agreement has been submitted with the rent "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter v eviction and recovery of possession of premises by landlord ( 1 ) notwithstanding anything contained in section 21 or section 22, where any premises let out for rent comprises vacant land, upon which it is permissible under the municipal bye - laws for the time being in force to erect any building whether for residence or for any other purpose, and the landlord who intends to erect such building is unable to obtain possession of the same from the tenant on the basis of the tenancy agreement, the landlord or, in case of death of the landlord, his legal heirs, may file an application in this behalf, in such special provision regarding vacant land. form and manner as may be prescribed, before the rent court."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter v eviction and recovery of possession of premises by the landlord 21. eviction and recovery of possession of premises by landlord. 22. eviction and recovery of possession of premises in case of death of landlord. 23. enhancement of rent in case of refusal by tenant to vacate. 24. refund of advance rent by landlord. 25. payment of rent during eviction proceedings. 26. permission to build additional structures. 27. special provision regarding vacant land. 28. vacant possession to landlord. 29. provisions regarding notice of giving up possession by tenant."
+                    }
+                ],
+                "language": "English",
+                "question": "Under what conditions can my landlord evict me?"
+            },
+            {
+                "role": "user",
+                "content": "Explain the security deposit provisions under the Model Tenancy Act, 2021.",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* Mentioned under the general headings in the provided text related to security deposits (specific section numbers are not provided in the retrieved text).\n\n### 2. Explanation\nUnder the Model Tenancy Act, 2021, the security deposit that you (the tenant) must pay in advance is decided through mutual agreement between you and your landlord, and it must be specified in the tenancy agreement. \n\nAdditionally, if the rented property becomes uninhabitable due to a force majeure event (an unexpected or unavoidable catastrophe), and the landlord fails to make the necessary repairs or the property cannot be made inhabitable, the landlord is required to refund your security deposit and any advance rent. This refund must be given within fifteen days of the expiry of the notice period, after making any due deductions for your liabilities, if any.\n\n### 3. What This Means for You\n* **Negotiation:** You and your landlord will mutually agree on the advance security deposit amount, which needs to be clearly written down in your tenancy agreement.\n* **Safety Net in Emergencies:** If an unexpected event makes your home unsafe or impossible to live in, and the landlord cannot or will not repair it, you are protected. You have the right to receive a full refund of your security deposit and advance rent within 15 days of the notice period ending (minus any legitimate dues you owe).\n\n### 4. Important Note\n* **Legal Limitations:** The information provided here is strictly based on the retrieved portions of the Model Tenancy Act, 2021. \n* **State-Specific Considerations:** The Model Tenancy Act is merely a model framework. It does not automatically apply in every Indian state or Union Territory. Its applicability and enforcement entirely depend on whether and how the relevant State or Union Territory government chooses to adopt it.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. original tenancy agreement to be retained by landlord and tenant. 13. rent and other charges payable and receipt for payment thereof. 14. deposit of rent with rent authority. 15. repair and maintenance of property. 16. tenant to look after premises. 17. entry into premises. 18. information as to property manager. 19. duties of property manager and consequences of violation. 20. withholding essential supply or service."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant ( 6 ) where the premises let out on rent becomes uninhabitable for the tenant due to an event of force majeure or the tenant is unable to reside due to occurrence of such event, the landlord shall not charge rent from the tenant until the said premises is restored by the landlord, subject to the provisions of this section, to be inhabitable : provided that where the rented premises becomes uninhabitable as specified in sub - section ( 5 ) or this sub - section and the landlord repair and maintenance of property. fails to carry out the required repairs to make it inhabitable or the said premises could not be made inhabitable, then, the security deposit and advance rent shall be refunded by the landlord to the tenant within a period of fifteen days of the expiry of the notice period, after making due deduction of liability of the ten"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "revised rent and other charges payable by the tenant and also fix the date from which such revised rent becomes payable. 11. ( 1 ) the security deposit to be paid by the tenant in advance shall be such as may be agreed upon between the landlord and the tenant in the tenancy agreement, which shall - - revision of rent. rent authority to determine the revised rent in case of dispute. security deposit."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    }
+                ],
+                "language": "English",
+                "question": "Explain the security deposit provisions under the Model Tenancy Act, 2021."
+            }
+        ]
+    },
+    {
+        "id": "361156bb-6b47-4c6b-9f78-dd622e95e2b0",
+        "title": "What are my rights as a tenant?",
+        "date": "2026-12-19 08:18:00",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "What are my rights as a tenant?",
+                "language": "Telugu",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* ఈ క్రింది సెక్షన్‌లు అందుబాటులో ఉన్న సమాచారం ప్రకారం వర్తిస్తాయి:\n  * సెక్షన్ 5 (1): అద్దె ఒప్పందం మరియు కాలపరిమితి (Tenancy agreement and period)\n  * చాప్టర్ IV, సెక్షన్ 12: అసలు అద్దె ఒప్పందాన్ని భూస్వామి మరియు అద్దెదారు నిలుపుకోవడం (Original tenancy agreement to be retained by landlord and tenant)\n  * చాప్టర్ IV, సెక్షన్ 13: అద్దె మరియు ఇతర ఛార్జీల చెల్లింపు మరియు రసీదు (Rent and other charges payable and receipt for payment thereof)\n  * చాప్టర్ IV, సెక్షన్ 14: అద్దె అధికార కేంద్రం వద్ద అద్దె జమ చేయడం (Deposit of rent with rent authority)\n  * చాప్టర్ IV, సెక్షన్ 15: ఆస్తి మరమ్మత్తు మరియు నిర్వహణ (Repair and maintenance of property)\n  * చాప్టర్ IV, సెక్షన్ 16: అద్దెదారు ప్రాంగణాన్ని చూసుకోవడం (Tenant to look after premises)\n  * చాప్టర్ IV, సెక్షన్ 17: ప్రాంగణంలోకి ప్రవేశం (Entry into premises)\n  * చాప్టర్ IV, సెక్షన్ 20: అవసరమైన సరఫరా లేదా సేవలను నిలిపివేయడం (Withholding essential supply or service)\n  * చాప్టర్ II, సెక్షన్ 7: సబ్-లెటింగ్పై ఆంక్షలు (Restriction on sub-letting)\n\n---\n\n### 2. Explanation\nమోడల్ టెనెన్సీ యాక్ట్, 2021 ప్రకారం అద్దెదారుగా మీకు కొన్ని హక్కులు మరియు బాధ్యతలు ఉంటాయి:\n* **అద్దె కాలపరిమితి:** ఈ చట్టం అమల్లోకి వచ్చిన తర్వాత కుదుర్చుకునే ప్రతి అద్దె ఒప్పందం భూస్వామి మరియు అద్దెదారు పరస్పర అంగీకారంతో, అద్దె ఒప్పందంలో పేర్కొన్న కాలానికి మాత్రమే చెల్లుబాటు అవుతుంది (సెక్షన్ 5(1)).\n* **ఉప-అద్దె (Sub-letting) నిబంధనలు:** మీరు ప్రస్తుత అద్దె ఒప్పందానికి అనుబంధ ఒప్పందం (supplementary agreement) కుదుర్చుకోకుండా మొత్తం ప్రాంగణాన్ని లేదా దాని భాగాన్ని ఇతరులకు ఉప-అద్దెకు ఇవ్వడానికి, బదిలీ చేయడానికి లేదా మీ హక్కులను కేటాయించడానికి వీలు లేదు (సెక్షన్ 7(1)).\n* **నిర్వహణ మరియు బాధ్యతలు:** మీరు ప్రాంగణానికి ఉద్దేశపూర్వకంగా లేదా నిర్లక్ష్యంగా ఎటువంటి నష్టం కలిగించకూడదు. ఏదైనా నష్టం జరిగితే భూస్వామికి రాతపూర్వకంగా తెలియజేయాలి. అద్దె ప్రారంభంలో ఉన్న పరిస్థితిని బట్టి ప్రాంగణాన్ని, ఫిట్టింగ్‌లను సహేతుకమైన రీతిలో జాగ్రత్తగా చూసుకోవాలి (సెక్షన్ 16).\n* **భూస్వామి ప్రవేశం:** మరమ్మతులు చేయడానికి, తనిఖీ చేయడానికి లేదా ఇతర కారణాల కోసం భూస్వామి లేదా ప్రాపర్టీ మేనేజర్ మీ ప్రాంగణంలోకి ప్రవేశించాలంటే, కనీసం ఇరవై నాలుగు గంటల ముందు రాతపూర్వకంగా లేదా ఎలక్ట్రానిక్ మాధ్యమం ద్వారా మీకు నోటీసు ఇవ్వాలి (సెక్షన్ 17(1)).\n* **అదనపు అంశాలు:** ఒప్పందాల భద్రత, అద్దె చెల్లింపులు, రసీదులు, అద్దెను డిపాజిట్ చేయడం, మరమ్మతులు, మరియు అత్యవసర సేవలను నిలిపివేయడం వంటి అంశాలకు సంబంధించి చాప్టర్ IV కింద మీకు హక్కులు మరియు రక్షణలు ఉంటాయి.\n\n---\n\n### 3. What This Means for You\n* అద్దెకు దిగేటప్పుడు భూస్వామితో స్పష్టమైన అద్దె ఒప్పందాన్ని రాసుకుని, దానిని మీ దగ్గర ఉంచుకోవాలి.\n* మీరు ఉంటున్న ఇంటిని మీ సొంత ఇల్లులాగే జాగ్రత్తగా చూసుకోవాలి. ఎలాంటి నష్టం జరిగినా వెంటనే భూస్వామికి రాతపూర్వకంగా తెలపాలి.\n* ఇంటి मालिक (భూస్వామి) లేదా మేనేజర్ ఎలాంటి ముందస్తు నోటీసు ఇవ్వకుండా అకస్మాత్తుగా మీ ఇంట్లోకి ప్రవేశించడానికి వీలు లేదు. కనీసం 24 గంటల ముందే వారు మీకు నోటీసు ఇవ్వాలి.\n* మీ అనుమతి లేకుండా లేదా నిబంధనలకు విరుద్ధంగా సబ్-లెటింగ్ (ఇతరులకు అద్దెకు ఇవ్వడం) చేయకూడదు. ఒకవేళ సబ్-లెట్ చేయాల్సి వస్తే, అనుబంధ ఒప్పందం రాసుకొని నిబంధనల ప్రకారం అద్దె అధికార కేంద్రానికి (Rent Authority) తెలియజేయాలి.\n\n---\n\n### 4. Important Note\n* **చట్టం వర్తించే విధానం:** మోడల్ టెనెన్సీ యాక్ట్ (Model Tenancy Act, 2021) అనేది కేంద్ర ప్రభుత్వం రూపొందించిన ఒక \"మోడల్ ఫ్రేమ్‌వర్క్\" (ఆదర్శ చట్టం) మాత్రమే. ఇది భారతదేశంలోని అన్ని రాష్ట్రాల్లో ఆటోమేటిక్‌గా వర్తించదు.\n* సంబంధిత రాష్ట్ర ప్రభుత్వం లేదా కేంద్రపాలిత ప్రాంతం దీనిని ఆమోదించి, అధికారిక గెజిట్‌లో నోటిఫై చేసిన తర్వాతే ఆయా ప్రాంతాలలో ఈ చట్టం అమల్లోకి వస్తుంది. అందువల్ల మీ రాష్ట్రం ఈ చట్టాన్ని అధికారికంగా ఆమోదించిందా లేదా అనేది మీరు పరిశీలించాలి.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. original tenancy agreement to be retained by landlord and tenant. 13. rent and other charges payable and receipt for payment thereof. 14. deposit of rent with rent authority. 15. repair and maintenance of property. 16. tenant to look after premises. 17. entry into premises. 18. information as to property manager. 19. duties of property manager and consequences of violation. 20. withholding essential supply or service."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter i preliminary 1. ( 1 ) this act may be called the ( name of state / union territory ) tenancy act, 2020. ( 2 ) it extends to the whole of the state / union territory of ( name of state / union territory ) : ( 3 ) it shall come into force on such date as the state government / union territory administration may, by notification in the official gazette, appoint and different dates may be appointed for different provisions of this act. short title, extent and commencement. 2. in this act, unless the context otherwise requires, - - definitions. ( a ) \" landlord \", whether called landowner or lessor or by any other name, means a person who receives or is entitled to receive, the rent of any premises, on his own account, if the premises were let to a tenant, and shall include - - ( i ) his successor - in - interest ; and ( ii ) a trustee or guardian or receiver receiving rent for any p"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 16. during the subsistence of tenancy, the tenant shall - - ( a ) not intentionally or negligently damage the premises or permit such damage ; ( b ) inform in writing the landlord of any damage ; ( c ) take reasonable care of the premises and its contents including fitting and fixtures and keep it reasonably habitable having regard to its condition at the commencement of tenancy and the normal incidence of living. 17. ( 1 ) every landlord or the property manager may enter the premises let out on rent after serving a notice, in writing or through electronic mode, to the tenant at least twenty four hours before the time of entry under the following circumstances, namely : - - ( a ) to carry out repairs or replacement or to do or to get work done in the premises ; or ( b ) to carry out an inspection of the premises for the purpose of "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    }
+                ],
+                "language": "Telugu",
+                "question": "What are my rights as a tenant?"
+            }
+        ]
+    },
+    {
+        "id": "c4f8ba24-5dd8-4710-b9fb-793e1c6c0b23",
+        "title": "Explain landlord responsibilities under the Model Tenancy Act, 2021.",
+        "date": "2026-12-19 08:23:30",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "Explain landlord responsibilities under the Model Tenancy Act, 2021.",
+                "language": "Telugu",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\nసేకరించిన సమాచారం ప్రకారం, భూస్వామి బాధ్యతలకు సంబంధించి నిర్దిష్ట సెక్షన్ నంబర్లు అందుబాటులో లేవు, అయితే ఇది అందించబడిన పత్రాలలోని భాగం (Part A) కింద పేర్కొనబడింది.\n\n### 2. Explanation\nమోడల్ టెనెన్సీ యాక్ట్, 2021 ప్రకారం భూస్వామి యొక్క బాధ్యతలు క్రింది విధంగా ఉన్నాయి:\n* టెనెంట్ చేసిన నష్టం వల్ల కాకుండా, ఇతర అన్ని రకాల నిర్మాణ పరమైన మరమ్మతులు (structural repairs) చేయడం.\n* గోడలకు సున్నం వేయడం మరియు తలుపులు, కిటికీలకు రంగులు వేయడం.\n* అవసరమైనప్పుడు ప్లంబింగ్ పైపులను మార్చడం.\n* అంతర్గత మరియు బాహ్య విద్యుత్ వైరింగ్ (electrical wiring) మరియు దానికి సంబంధించిన నిర్వహణ పనులు అవసరమైనప్పుడు చేయడం.\n\n### 3. What This Means for You\nఒక అద్దెదారుగా (Tenant) మీకు ఈ నిబంధనల ద్వారా స్పష్టమైన ప్రయోజనాలు ఉన్నాయి:\n* ఇంటి నిర్మాణానికి సంబంధించిన పెద్ద మరమ్మతులు, ఎలక్ట్రికల్ వైరింగ్, ప్లంబింగ్ మరియు ఇంటికి సున్నం వేయడం వంటి ఖర్చులను మీరు భరించాల్సిన అవసరం లేదు. ఇవన్నీ భూస్వామి బాధ్యత కింద వస్తాయి.\n* అయితే, మీ స్వంత నిర్లక్ష్యం లేదా తప్పు వల్ల ఇంటికి ఏదైనా నష్టం వాటిల్లితే, ఆ మరమ్మతుల బాధ్యత మీదే ఉంటుంది.\n\n### 4. Important Note\nమోడల్ టెనెన్సీ యాక్ట్ అనేది కేవలం ఒక నమూనా చట్టం (model framework) మాత్రమే. దీని వర్తింపు అనేది సంబంధిత రాష్ట్రం లేదా కేంద్ర పాలిత ప్రాంతం దానిని ఆమోదించి అమలు చేయడంపై ఆధారపడి ఉంటుంది. అందువల్ల, ఇది ప్రతి భారతీయ రాష్ట్రంలోనూ స్వయంచాలకంగా వర్తించదు.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 19. ( 1 ) the duties of the property manager shall include the following, namely : - - ( a ) to collect rent against receipt ; ( b ) to do essential repairs on behalf of the landlord ; ( c ) to inspect the premises from time to time ; ( d ) to give notices to tenant for - - ( i ) proper maintenance of the premises ; ( ii ) delay in payment of rent ; ( iii ) revision of rent ; ( iv ) vacation of premises ; ( v ) renewal of tenancy ; ( e ) help in resolution of disputes among tenants and between landlord and tenant ; duties of property manager and consequences of violation of duties. ( f ) any other matters relating to tenancy to be acted upon only on the instructions of the landlord. ( 2 ) where the property manager acts, in contravention of the provisions of sub - section ( 1 ) or against the instructions of the landlord, the rent "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter i preliminary 1. ( 1 ) this act may be called the ( name of state / union territory ) tenancy act, 2020. ( 2 ) it extends to the whole of the state / union territory of ( name of state / union territory ) : ( 3 ) it shall come into force on such date as the state government / union territory administration may, by notification in the official gazette, appoint and different dates may be appointed for different provisions of this act. short title, extent and commencement. 2. in this act, unless the context otherwise requires, - - definitions. ( a ) \" landlord \", whether called landowner or lessor or by any other name, means a person who receives or is entitled to receive, the rent of any premises, on his own account, if the premises were let to a tenant, and shall include - - ( i ) his successor - in - interest ; and ( ii ) a trustee or guardian or receiver receiving rent for any p"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "part a : responsibilities of the landlord 1. structural repairs except those necessitated by damage caused by the tenant. 2. whitewashing of walls and painting of doors and windows. 3. changing and plumbing pipes when necessary. 4. internal and external electrical wiring and related maintenance when necessary."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 4. ( 1 ) notwithstanding anything contained in this act or any other law for the time being in force, no person shall, after the commencement of this act, let or take on rent any premises except by an agreement in writing, which shall be informed to the rent authority by the landlord and tenant jointly, in the form specified in the first schedule within a period of two months from the date of tenancy agreement. ( 2 ) where the landlord and the tenant fail to jointly inform the execution of the tenancy agreement referred to in sub - section ( 1 ), the landlord and tenant shall separately inform the execution of tenancy agreement to the rent authority within a period of one month from the date of expiry of the period specified in sub - section ( 1 ). ( 3 ) the rent authority shall, within three months from the date of its appointment, put in place a digital platform in t"
+                    }
+                ],
+                "language": "Telugu",
+                "question": "Explain landlord responsibilities under the Model Tenancy Act, 2021."
+            }
+        ]
+    },
+    {
+        "id": "70e5cd97-00d8-45fd-91a3-c916a6772c0f",
+        "title": "What are my rights as a tenant?",
+        "date": "2026-12-19 09:20:30",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "What are my rights as a tenant?",
+                "language": "Hindi",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* Chapter I, Section 1 (Short title, extent and commencement)\n* Chapter II, Section 5(1) (Validity of tenancy period) and Section 7 (Restriction on sub-letting)\n* Chapter IV, Section 12, 13, 14, 15, 16, 17, 18, 19, and 20 (Rights and obligations of landlord and tenant, including original tenancy agreement, rent payment and receipts, rent deposit, repair and maintenance, looking after premises, entry into premises, property manager information, and withholding essential supplies or services)\n\n---\n\n### 2. Explanation\nमॉडल tenancy एक्ट के तहत एक किरायेदार के रूप में आपके अधिकार और जिम्मेदारियां निम्नलिखित हैं:\n* **किराये की अवधि:** इस अधिनियम के लागू होने के बाद की गई हर किरायेदारी मकान मालिक और आपके बीच तय की गई और किराये के समझौते (tenancy agreement) में निर्दिष्ट अवधि के लिए वैध होगी (धारा 5(1))।\n* **उप-किरायेदारी (Sub-letting) पर प्रतिबंध:** आप समझौते में कोई पूरक (supplementary) समझौता किए बिना पूरी संपत्ति या उसके किसी हिस्से को उप-किराये पर नहीं दे सकते, न ही अपने अधिकार ट्रांसफर कर सकते हैं (धारा 7)।\n* **देखभाल और मरम्मत:** किराये की अवधि के दौरान, आपको जानबूझकर या लापरवाही से संपत्ति को नुकसान नहीं पहुंचाना चाहिए, किसी भी नुकसान की लिखित रूप में मकान मालिक को सूचना देनी चाहिए, और संपत्ति तथा उसके सामान की उचित देखभाल करनी चाहिए ताकि वह रहने योग्य बनी रहे (धारा 16)।\n* **मकान मालिक का प्रवेश:** मकान मालिक या प्रॉपर्टी मैनेजर कम से कम चौबीस घंटे पहले लिखित या इलेक्ट्रॉनिक माध्यम से नोटिस देकर मरम्मत, निरीक्षण या अन्य कारणों से किराए पर दी गई संपत्ति में प्रवेश कर सकते हैं (धारा 17)।\n* **अन्य अधिकार और विषय:** अधिनियम के तहत किराए और अन्य शुल्कों के भुगतान की रसीद, किराया प्राधिकरण के पास किराया जमा करना, मरम्मत और रखरखाव, और आवश्यक आपूर्ति या सेवाओं को रोकने से जुड़े प्रावधान भी शामिल हैं (धारा 12 से 20)।\n\n---\n\n### 3. What This Means for You\n* आपको मकान मालिक के साथ तय अवधि के लिए वैध समझौते के तहत रहने का अधिकार है।\n* आपको संपत्ति की उचित देखभाल करनी होगी और यदि कोई नुकसान होता है, तो उसकी लिखित जानकारी तुरंत मकान मालिक को देनी होगी।\n* आप बिना अनुमति के अपनी संपत्ति किसी और को किराए पर (sub-let) नहीं दे सकते।\n* मकान मालिक को निरीक्षण या मरम्मत के लिए आने से पहले आपको कम से कम 24 घंटे पहले नोटिस देना होगा।\n\n---\n\n### 4. Important Note\nयह ध्यान रखना बहुत महत्वपूर्ण है कि मॉडल टेनेंसी एक्ट (Model Tenancy Act, 2021) सीधे तौर पर हर भारतीय राज्य में अपने आप लागू नहीं होता है। यह एक मॉडल फ्रेमवर्क (आदर्श ढांचा) है, और इसकी प्रयोज्यता (applicability) संबंधित राज्य या केंद्र शासित प्रदेश द्वारा इसे आधिकारिक राजपत्र (official gazette) में अपनी अधिसूचना के माध्यम से अपनाए जाने पर निर्भर करती है।",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. original tenancy agreement to be retained by landlord and tenant. 13. rent and other charges payable and receipt for payment thereof. 14. deposit of rent with rent authority. 15. repair and maintenance of property. 16. tenant to look after premises. 17. entry into premises. 18. information as to property manager. 19. duties of property manager and consequences of violation. 20. withholding essential supply or service."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter i preliminary 1. ( 1 ) this act may be called the ( name of state / union territory ) tenancy act, 2020. ( 2 ) it extends to the whole of the state / union territory of ( name of state / union territory ) : ( 3 ) it shall come into force on such date as the state government / union territory administration may, by notification in the official gazette, appoint and different dates may be appointed for different provisions of this act. short title, extent and commencement. 2. in this act, unless the context otherwise requires, - - definitions. ( a ) \" landlord \", whether called landowner or lessor or by any other name, means a person who receives or is entitled to receive, the rent of any premises, on his own account, if the premises were let to a tenant, and shall include - - ( i ) his successor - in - interest ; and ( ii ) a trustee or guardian or receiver receiving rent for any p"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 16. during the subsistence of tenancy, the tenant shall - - ( a ) not intentionally or negligently damage the premises or permit such damage ; ( b ) inform in writing the landlord of any damage ; ( c ) take reasonable care of the premises and its contents including fitting and fixtures and keep it reasonably habitable having regard to its condition at the commencement of tenancy and the normal incidence of living. 17. ( 1 ) every landlord or the property manager may enter the premises let out on rent after serving a notice, in writing or through electronic mode, to the tenant at least twenty four hours before the time of entry under the following circumstances, namely : - - ( a ) to carry out repairs or replacement or to do or to get work done in the premises ; or ( b ) to carry out an inspection of the premises for the purpose of "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    }
+                ],
+                "language": "Hindi",
+                "question": "What are my rights as a tenant?"
+            }
+        ]
+    },
+    {
+        "id": "36229431-2ba0-4385-96a6-014a8bfb837b",
+        "title": "What are my rights as a tenant?",
+        "date": "2026-12-19 14:36:37",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "What are my rights as a tenant?",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* **Section 5 (1)** (Short title, extent and commencement / Tenancy duration)\n* **Chapter IV, Section 12**: Original tenancy agreement to be retained by landlord and tenant.\n* **Chapter IV, Section 13**: Rent and other charges payable and receipt for payment thereof.\n* **Chapter IV, Section 14**: Deposit of rent with rent authority.\n* **Chapter IV, Section 15**: Repair and maintenance of property.\n* **Chapter IV, Section 16**: Tenant to look after premises.\n* **Chapter IV, Section 17**: Entry into premises.\n* **Chapter IV, Section 18**: Information as to property manager.\n* **Chapter IV, Section 19**: Duties of property manager and consequences of violation.\n* **Chapter IV, Section 20**: Withholding essential supply or service.\n* **Chapter II, Section 7**: Restriction on sub-letting.\n\n### 2. Explanation\nAs a tenant, your tenancy period is decided and agreed upon between you and your landlord in the tenancy agreement (Section 5(1)). \n\nUnder Chapter IV, your rights and responsibilities include:\n* **Documentation and Payments:** You are entitled to retain a copy of the original tenancy agreement (Section 12) and receive a proper receipt for any rent or other charges paid (Section 13). You also have provisions relating to the deposit of rent with the rent authority (Section 14).\n* **Care of Premises:** During the tenancy, you must take reasonable care of the premises, its contents, fittings, and fixtures to keep it reasonably habitable (Section 16). You must not intentionally or negligently damage the property, and you must inform the landlord in writing if any damage occurs.\n* **Privacy and Entry:** A landlord or property manager can only enter your rented premises after giving you a written or electronic notice at least 24 hours in advance. Such entry is permitted for specific reasons, such as carrying out repairs, replacements, or inspections to check if the property is habitable (Section 17).\n* **Services and Management:** You are protected regarding essential supplies and services (Section 20). You also have the right to receive information about any property manager (Section 18) and understand their duties and violations (Section 19).\n* **Sub-letting Restrictions:** After the Act commences, you cannot sub-let the whole or part of the premises, or transfer/assign your rights, unless you enter into a supplementary agreement to the existing tenancy agreement. If sub-letting happens this way, you and the landlord must jointly inform the rent authority within two months (Section 7).\n\n### 3. What This Means for You\nPractically, this means you must ensure you have a written tenancy agreement that clearly states your rental period. You should always ask for and keep payment receipts for rent. You must treat the property with care, avoid causing damage, and notify your landlord immediately if damage happens. Your landlord cannot just walk into your home whenever they please; they must give you at least 24 hours' notice before entering for inspections or repairs. Additionally, if you wish to sub-let the property, you cannot do it freely and must follow the proper legal procedure involving a supplementary agreement and notification to the rent authority.\n\n### 4. Important Note\nThe Model Tenancy Act is a model framework created by the central government. It is important to remember that it does not automatically apply in every Indian state or Union Territory. Its applicability depends entirely on its formal adoption and enactment by the relevant State Government or Union Territory Administration.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. original tenancy agreement to be retained by landlord and tenant. 13. rent and other charges payable and receipt for payment thereof. 14. deposit of rent with rent authority. 15. repair and maintenance of property. 16. tenant to look after premises. 17. entry into premises. 18. information as to property manager. 19. duties of property manager and consequences of violation. 20. withholding essential supply or service."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter i preliminary 1. ( 1 ) this act may be called the ( name of state / union territory ) tenancy act, 2020. ( 2 ) it extends to the whole of the state / union territory of ( name of state / union territory ) : ( 3 ) it shall come into force on such date as the state government / union territory administration may, by notification in the official gazette, appoint and different dates may be appointed for different provisions of this act. short title, extent and commencement. 2. in this act, unless the context otherwise requires, - - definitions. ( a ) \" landlord \", whether called landowner or lessor or by any other name, means a person who receives or is entitled to receive, the rent of any premises, on his own account, if the premises were let to a tenant, and shall include - - ( i ) his successor - in - interest ; and ( ii ) a trustee or guardian or receiver receiving rent for any p"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 16. during the subsistence of tenancy, the tenant shall - - ( a ) not intentionally or negligently damage the premises or permit such damage ; ( b ) inform in writing the landlord of any damage ; ( c ) take reasonable care of the premises and its contents including fitting and fixtures and keep it reasonably habitable having regard to its condition at the commencement of tenancy and the normal incidence of living. 17. ( 1 ) every landlord or the property manager may enter the premises let out on rent after serving a notice, in writing or through electronic mode, to the tenant at least twenty four hours before the time of entry under the following circumstances, namely : - - ( a ) to carry out repairs or replacement or to do or to get work done in the premises ; or ( b ) to carry out an inspection of the premises for the purpose of "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    }
+                ],
+                "language": "English",
+                "question": "What are my rights as a tenant?"
+            }
+        ]
+    },
+    {
+        "id": "a46d6c9c-906d-44da-b7e8-58672b3bbbd2",
+        "title": "What are my rights as a tenant?",
+        "date": "2026-12-19 15:46:09",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "What are my rights as a tenant?",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "user",
+                "content": "Explain tenant responsibilities under the Model Tenancy Act, 2021.",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* Chapter II, Section 7 (\"Restriction on sub-letting\")\n* Other specific tenant responsibilities regarding structural repairs are detailed in the provided text, though specific section numbers are not mentioned in the retrieved context.\n\n### 2. Explanation\nUnder the Model Tenancy Act, 2021, if you are a tenant, you have specific rules you must follow regarding your rented premises:\n* **Sub-letting and Transfer:** After the Act commences, you cannot sub-let the whole or any part of your premises, nor can you transfer or assign your rights in the tenancy agreement, unless you enter into a supplementary agreement to your existing tenancy agreement. If you do sub-let through a supplementary agreement, both you and your landlord must jointly inform the Rent Authority about it within two months of executing that agreement.\n* **Damage and Repairs:** While the landlord is generally responsible for structural repairs, whitewashing, painting, plumbing, and electrical wiring, you are responsible for any damage caused by you that necessitates repairs. \n\n### 3. What This Means for You\n* **Be Careful with Sub-letting:** Do not try to rent out your space to someone else or transfer your lease without following the proper legal steps (a supplementary agreement). If you do legally sub-let, make sure you and your landlord inform the Rent Authority together within two months.\n* **Take Care of the Property:** You are responsible for any damage you cause to the property. If damage happens because of your actions, you may have to pay for or deal with the resulting repairs rather than expecting the landlord to cover them.\n\n### 4. Important Note\n* **Model Framework:** The Model Tenancy Act, 2021 is a model framework and its applicability depends entirely on its adoption by the relevant State or Union Territory. It does not automatically apply in every Indian state. \n* **Missing Information:** Some detailed responsibilities or specific section numbers for maintenance and duties may not be fully present in the retrieved context.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 19. ( 1 ) the duties of the property manager shall include the following, namely : - - ( a ) to collect rent against receipt ; ( b ) to do essential repairs on behalf of the landlord ; ( c ) to inspect the premises from time to time ; ( d ) to give notices to tenant for - - ( i ) proper maintenance of the premises ; ( ii ) delay in payment of rent ; ( iii ) revision of rent ; ( iv ) vacation of premises ; ( v ) renewal of tenancy ; ( e ) help in resolution of disputes among tenants and between landlord and tenant ; duties of property manager and consequences of violation of duties. ( f ) any other matters relating to tenancy to be acted upon only on the instructions of the landlord. ( 2 ) where the property manager acts, in contravention of the provisions of sub - section ( 1 ) or against the instructions of the landlord, the rent "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter i preliminary 1. ( 1 ) this act may be called the ( name of state / union territory ) tenancy act, 2020. ( 2 ) it extends to the whole of the state / union territory of ( name of state / union territory ) : ( 3 ) it shall come into force on such date as the state government / union territory administration may, by notification in the official gazette, appoint and different dates may be appointed for different provisions of this act. short title, extent and commencement. 2. in this act, unless the context otherwise requires, - - definitions. ( a ) \" landlord \", whether called landowner or lessor or by any other name, means a person who receives or is entitled to receive, the rent of any premises, on his own account, if the premises were let to a tenant, and shall include - - ( i ) his successor - in - interest ; and ( ii ) a trustee or guardian or receiver receiving rent for any p"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "part a : responsibilities of the landlord 1. structural repairs except those necessitated by damage caused by the tenant. 2. whitewashing of walls and painting of doors and windows. 3. changing and plumbing pipes when necessary. 4. internal and external electrical wiring and related maintenance when necessary."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    }
+                ],
+                "language": "English",
+                "question": "Explain tenant responsibilities under the Model Tenancy Act, 2021."
+            },
+            {
+                "role": "user",
+                "content": "What are my rights as a tenant?",
+                "language": "Telugu",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "user",
+                "content": "How much security deposit can a landlord collect?",
+                "language": "Telugu",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "ఇక్కడ మోడల్ టెనెన్సీ యాక్ట్, 2021 (Model Tenancy Act, 2021) ప్రకారం సెక్యూరిటీ డిపాజిట్‌కు సంబంధించి టెనెంట్ (అద్దెదారు) దృక్పథం నుండి వివరణ ఇవ్వబడింది:\n\n### 1. Relevant Section(s)\nసేకరించిన సమాచారం ప్రకారం, ఇది \"అధ్యాయం III - అద్దె (Chapter III - Rent)\" మరియు సెక్యూరిటీ డిపాజిట్‌కు సంబంధించిన నిబంధనల క్రింద వస్తుంది (అందుబాటులో ఉన్న సమాచారంలో నిర్దిష్ట సెక్షన్ సంఖ్య పేర్కొనబడలేదు).\n\n### 2. Explanation\nమోడల్ టెనెన్సీ యాక్ట్ ప్రకారం, ల్యాండ్‌లార్డ్ (యజమాని) టెనెంట్ నుండి ముందస్తుగా వసూలు చేసే సెక్యూరిటీ డిపాజిట్ ఎంత ఉండాలనే దానిపై కొన్ని పరిమితులు ఉన్నాయి:\n* **నివాస ప్రాంగణాల (Residential premises) కోసం:** సెక్యూరిటీ డిపాజిట్ రెండు నెలల అద్దెకు మించకూడదు.\n* **వాణిజ్య ప్రాంగణాల (Non-residential premises) కోసం:** సెక్యూరిటీ డిపాజిట్ ఆరు నెలల అద్దెకు మించకూడదు.\n* అద్దె ఒప్పందంలో (tenancy agreement) అంగీకరించిన విధంగా ముందస్తు సెక్యూరిటీ డిపాజిట్‌ను చెల్లించాల్సి ఉంటుంది. \n* టెనెంట్ యొక్క ఏవైనా బాధ్యతలు లేదా బకాయిలను మినహాయించుకున్న తర్వాత, ఖాళీ స్వాధీనాన్ని తిరిగి తీసుకునే తేదీన టెనెంట్‌కు సెక్యూరిటీ డిపాజిట్‌ను తిరిగి చెల్లించాలి.\n\n### 3. What This Means for You\n* టెనెంట్‌గా మీరు నివాస గృహంలో ఉంటున్నట్లయితే, యజమాని గరిష్టంగా **రెండు నెలల అద్దెను మాత్రమే** సెక్యూరిటీ డిపాజిట్‌గా తీసుకోవడానికి నిబంధన ఉంది. అదే వాణిజ్య భవనం అయితే అది ఆరు నెలల అద్దె వరకు ఉండవచ్చు.\n* మీరు అద్దె ప్రాంగణాన్ని ఖాళీ చేసి తిరిగి అప్పగించే రోజున, మీ తరఫున ఏవైనా బాధ్యతలు (ఉదాహరణకు బిల్లులు లేదా నష్టాలు) ఉంటే వాటిని మినహాయించుకుని మిగిలిన సెక్యూరిటీ డిపాజిట్ మొత్తాన్ని మీకు వాపసు ఇవ్వాల్సి ఉంటుంది.\n\n### 4. Important Note\n* **చట్టం యొక్క స్వభావం:** మోడల్ టెనెన్సీ యాక్ట్ అనేది ఒక కేంద్ర నమూనా చట్టం (model framework) మాత్రమే. ఇది భారతదేశంలోని అన్ని రాష్ట్రాల్లో స్వయంచాలకంగా వర్తించదు. \n* **రాష్ట్రాల పరిధి:** ఈ చట్టం యొక్క వర్తింపు మరియు అమలు అనేది సంబంధిత రాష్ట్రం లేదా కేంద్ర పాలিত ప్రాంతం (State or Union Territory) దీనిని ఏ విధంగా ఆమోదించి అమలు చేస్తుందనే దానిపై ఆధారపడి ఉంటుంది. \n* *(గమనిక: సేకరించిన సందర్భంలో నిర్దిష్ట సెక్షన్ నంబర్లు పూర్తిగా లభించని కారణంగా, అందుబాటులో ఉన్న సమాచారం మేరకు మాత్రమే ఈ వివరాలు అందించబడ్డాయి).*",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iii rent ( a ) not exceed two months rent, in case of residential premises ; and ( b ) not exceed six months rent, in case of non - residential premises. ( 2 ) the security deposit shall be refunded to the tenant on the date of taking over vacant possession of the premises from the tenant, after making due deduction of any liability of the tenant."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "revised rent and other charges payable by the tenant and also fix the date from which such revised rent becomes payable. 11. ( 1 ) the security deposit to be paid by the tenant in advance shall be such as may be agreed upon between the landlord and the tenant in the tenancy agreement, which shall - - revision of rent. rent authority to determine the revised rent in case of dispute. security deposit."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant provided that if the cost for such repairs exceed the security deposit, the tenant shall be liable to pay the excess cost including the security deposit so deducted to the landlord within a period of one month of the issue of notice by the landlord in that regard. ( 4 ) in case the landlord refuses to carry out the repairs referred to in sub - section ( 1 ) or sub - section ( 2 ), the tenant may carry out such repairs and deduct the expenditure incurred towards the same from the rent to be paid for the succeeding months : provided that in no case the deduction from rent in any one month shall exceed fifty per cent of the agreed rent for a month. ( 5 ) where the premises is uninhabitable without the repairs and the landlord refuses to carry out the required repairs, after being called upon by the tenant in writing to do so, the tena"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. original tenancy agreement to be retained by landlord and tenant. 13. rent and other charges payable and receipt for payment thereof. 14. deposit of rent with rent authority. 15. repair and maintenance of property. 16. tenant to look after premises. 17. entry into premises. 18. information as to property manager. 19. duties of property manager and consequences of violation. 20. withholding essential supply or service."
+                    }
+                ],
+                "language": "Telugu",
+                "question": "How much security deposit can a landlord collect?"
+            }
+        ]
+    },
+    {
+        "id": "eb555fe3-b61a-4e5e-956f-3295f7e3edc3",
+        "title": "What are my rights as a tenant?",
+        "date": "2026-12-19 15:47:36",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "What are my rights as a tenant?",
+                "language": "Telugu",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "మోడల్ టెన్సీ యాక్ట్, 2021 (Model Tenancy Act, 2021) ప్రకారం టెనెంట్ (అద్దెదారు) గా మీ హక్కులు, బాధ్యతలు మరియు రక్షణలకు సంబంధించిన సమాచారం క్రింద ఇవ్వబడింది:\n\n### 1. Relevant Section(s)\n* దొరికిన సందర్భం (Retrieved Context) ప్రకారం, చాప్టర్ IV (Chapter IV) లో టెనెంట్ల హక్కులు మరియు బాధ్యతలకు సంబంధించిన అంశాలు ఉన్నాయి. \n* సెక్షన్ 5 (1): అద్దె ఒప్పందంలో (Tenancy agreement) భూయజమాని (Landlord) మరియు టెనెంట్ పరస్పరం అంగీకరించి నిర్ణయించుకున్న కాలానికి అద్దె ఒప్పందం చెల్లుబాటు అవుతుంది.\n* సెక్షన్ 7 (1) & (2): సబ్-లెట్టింగ్ (అద్దెకు తీసుకున్నదాన్ని మళ్లీ వేరే వారికి ఇవ్వడం) పై నిబంధనలు.\n* సెక్షన్ 12 నుండి 20: ఒరిజినల్ అద్దె ఒప్పందాన్ని ఉంచుకోవడం, అద్దె మరియు ఇతర ఛార్జీల చెల్లింపులు, రసీదులు, అద్దె చెల్లింపును అద్దె అధికార కేంద్రం (Rent Authority) వద్ద జమ చేయడం, మరమ్మట్లు మరియు నిర్వహణ, ప్రాంగణాన్ని సంరక్షించడం, ప్రాంగణంలోకి ప్రవేశించడం, ప్రాప్త్ మేనేజర్ వివరాలు మరియు ముఖ్యమైన సరఫరాలను నిలిపివేయడం వంటి అంశాలు.\n* సెక్షన్ 16: అద్దె కాలంలో టెనెంట్ యొక్క బాధ్యతలు (ఉదాహరణకు: ఉద్దేశపూర్వకంగా నష్టం చేయకపోవడం, నష్టం జరిగితే రాతపూర్వకంగా తెలియజేయడం, సహేతుకమైన శ్రద్ధ తీసుకోవడం).\n* సెక్షన్ 17 (1): భూయజమాని లేదా ప్రాపర్టీ మేనేజర్ అద్దె ప్రాంగణంలోకి ప్రవేశించే నిబంధనలు.\n\n### 2. Explanation\n* **అద్దె కాలపరిమితి:** ఈ చట్టం అమల్లోకి వచ్చిన తర్వాత కుదుర్చుకునే ప్రతి అద్దె ఒప్పందం కూడా భూయజమాని మరియు టెనెంట్ మధ్య అంగీకరించిన కాలానికి చెల్లుబాటు అవుతుంది (సెక్షన్ 5(1)).\n* **సబ్-లెట్టింగ్ పై ఆంక్షలు:** ఈ చట్టం అమల్లోకి వచ్చిన తర్వాత, ప్రస్తుత అద్దె ఒప్పందానికి అనుబంధ ఒప్పందం (supplementary agreement) కుదుర్చుకోకుండా, టెనెంట్ ఎట్టి పరిస్థితుల్లోనూ అద్దెకు తీసుకున్న స్థలాన్ని పూర్తిగా లేదా పాక్షికంగా వేరే వారికి సబ్-లెట్ చేయడానికి లేదా తన హక్కులను బదిలీ చేయడానికి వీలులేదు (సెక్షన్ 7(1)). సబ్-లెట్ చేసినట్లయితే, భూయజమాని మరియు టెనెంట్ కలిసి ఆ ఒప్పందం కుదిరిన రెండు నెలల్లోపు అద్దె అధికార కేంద్రానికి (Rent Authority) తెలియజేయాలి (సెక్షన్ 7(2)).\n* **బాధ్యతలు మరియు సంరక్షణ:** అద్దె కాలంలో టెనెంట్ ప్రాంగణానికి ఉద్దేశపూర్వకంగా లేదా నిర్లక్ష్యంగా ఎలాంటి నష్టం కలిగించకూడదు. ఒకవేళ ఏదైనా నష్టం జరిగితే భూయజమానికి రాతపూర్వకంగా తెలియజేయాలి. ప్రాంగణాన్ని మరియు ఫిట్టింగ్‌లు, ఫీచర్‌లతో సహా దానిలోని వస్తువులను సహేతుకమైన రీతిలో జాగ్రత్తగా చూసుకోవాలి (సెక్షన్ 16).\n* **భూయజమాని ప్రవేశం:** మరమ్మట్లు చేయడం, ప్రదేశం నివసయోగ్యంగా ఉందో లేదో తనిఖీ చేయడం లేదా ఇతర కారణాల కోసం భూయజమాని లేదా ప్రాపర్టీ మేనేజర్ ప్రాంగణంలోకి ప్రవేశించాలంటే, ప్రవేశించడానికి కనీసం ఇరవై నాలుగు గంటల ముందు టెనెంట్‌కు రాతపూర్వకంగా లేదా ఎలక్ట్రానిక్ విధానంలో నోటీసు ఇవ్వాలి (సెక్షన్ 17(1)).\n\n### 3. What This Means for You\n* టెనెంట్‌గా మీరు మీ భూయజమానితో పరస్పరం అంగీకరించిన కాలపరిమితి ప్రకారం ఒప్పందాన్ని కలిగి ఉండే హక్కును కలిగి ఉన్నారు.\n* మీరు ప్రాంగణాన్ని చాలా జాగ్రత్తగా చూసుకోవాలి మరియు ఎటువంటి నష్టం వాటిల్లకుండా బాధ్యత వహించాలి. \n* మీరు మీ ఇష్టానుసారం ఆ స్థలాన్ని ఇతరులకు సబ్-లెట్ చేయడానికి లేదా బదిలీ చేయడానికి కుదరదు; అలా చేయాలంటే తప్పనిసరిగా సప్లిమెంటరీ ఒప్పందం ఉండాలి మరియు అద్దె అధికార కేంద్రానికి తెలియజేయాలి.\n* భూయజమాని మీ ఇంట్లోకి రావాలంటే కనీసం 24 గంటల ముందే నోటీసు ఇవ్వాల్సి ఉంటుంది, కాబట్టి మీ గోప్యతకు రక్షణ ఉంటుంది.\n\n### 4. Important Note\n* **మోడల్ చట్టం యొక్క స్వభావం:** మోడల్ టెన్సీ యాక్ట్, 2021 అనేది ఒక ఆదర్శప్రాయమైన చట్టపరమైన ఫ్రేమ్‌వర్క్ (Model Framework) మాత్రమే. దీని వర్తింపు అనేది సంబంధిత రాష్ట్రం లేదా కేంద్ర పాలిత ప్రాంతం దీనిని ఆమోదించి, వారి అధికారిక గెజిట్‌లో నోటిఫై చేసిన తర్వాతే వర్తిస్తుంది. \n* దొరికిన సందర్భంలో పేర్కొనబడిన నిర్దిష్ట నిబంధనలు లేదా సెక్షన్లు మీ రాష్ట్రం ఆమోదించిన చట్టంపై ఆధారపడి మారవచ్చు. అదనంగా, ఈ చట్టంలో పేర్కొనబడని కొన్ని అంశాలకు సంబంధించి సమాచారం ప్రస్తుత దొరికిన సందర్భంలో లభించలేదు.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. original tenancy agreement to be retained by landlord and tenant. 13. rent and other charges payable and receipt for payment thereof. 14. deposit of rent with rent authority. 15. repair and maintenance of property. 16. tenant to look after premises. 17. entry into premises. 18. information as to property manager. 19. duties of property manager and consequences of violation. 20. withholding essential supply or service."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter i preliminary 1. ( 1 ) this act may be called the ( name of state / union territory ) tenancy act, 2020. ( 2 ) it extends to the whole of the state / union territory of ( name of state / union territory ) : ( 3 ) it shall come into force on such date as the state government / union territory administration may, by notification in the official gazette, appoint and different dates may be appointed for different provisions of this act. short title, extent and commencement. 2. in this act, unless the context otherwise requires, - - definitions. ( a ) \" landlord \", whether called landowner or lessor or by any other name, means a person who receives or is entitled to receive, the rent of any premises, on his own account, if the premises were let to a tenant, and shall include - - ( i ) his successor - in - interest ; and ( ii ) a trustee or guardian or receiver receiving rent for any p"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 16. during the subsistence of tenancy, the tenant shall - - ( a ) not intentionally or negligently damage the premises or permit such damage ; ( b ) inform in writing the landlord of any damage ; ( c ) take reasonable care of the premises and its contents including fitting and fixtures and keep it reasonably habitable having regard to its condition at the commencement of tenancy and the normal incidence of living. 17. ( 1 ) every landlord or the property manager may enter the premises let out on rent after serving a notice, in writing or through electronic mode, to the tenant at least twenty four hours before the time of entry under the following circumstances, namely : - - ( a ) to carry out repairs or replacement or to do or to get work done in the premises ; or ( b ) to carry out an inspection of the premises for the purpose of "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    }
+                ],
+                "language": "Telugu",
+                "question": "What are my rights as a tenant?"
+            }
+        ]
+    },
+    {
+        "id": "45e45bab-4367-4050-9e87-8ba84ca3927e",
+        "title": "How much security deposit can a landlord collect?",
+        "date": "2026-12-19 18:32:50",
+        "role": "Property Manager",
+        "messages": [
+            {
+                "role": "user",
+                "content": "How much security deposit can a landlord collect?",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* Chapter III - Rent (Specific section numbers are not provided in the retrieved context).\n\n### 2. Explanation\nUnder the Model Tenancy Act, 2021, there is a clear limit on the amount of security deposit a landlord can collect from a tenant. The limits are structured based on the type of property:\n* **For residential premises:** The security deposit cannot exceed **two months' rent**.\n* **For non-residential premises:** The security deposit cannot exceed **six months' rent**.\n\nAdditionally, the Act specifies that the security deposit must be refunded to you (the tenant) on the date you hand over vacant possession of the premises back to the landlord, after making any due deductions for your pending liabilities.\n\n### 3. What This Means for You\n* **Financial Protection:** You are protected from paying excessive advance amounts. Landlords cannot demand exorbitant security deposits (such as 6 to 10 months of rent for a residential home). \n* **Refund Rights:** When you decide to vacate the property and hand it back properly, you have the right to receive your full security deposit back on that exact day, minus any legitimate deductions for unpaid bills or damages you are responsible for.\n\n### 4. Important Note\n* **Legal Limitations:** Landlords must strictly follow the prescribed limits (two months for residential and six months for non-residential) when asking for a security deposit.\n* **Model Framework and State Applicability:** Please note that the Model Tenancy Act, 2021, is a model framework created by the Central Government. It does not automatically apply across all Indian states. Its actual applicability and enforcement depend entirely on whether and how it has been formally adopted by your specific State or Union Territory.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iii rent ( a ) not exceed two months rent, in case of residential premises ; and ( b ) not exceed six months rent, in case of non - residential premises. ( 2 ) the security deposit shall be refunded to the tenant on the date of taking over vacant possession of the premises from the tenant, after making due deduction of any liability of the tenant."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. original tenancy agreement to be retained by landlord and tenant. 13. rent and other charges payable and receipt for payment thereof. 14. deposit of rent with rent authority. 15. repair and maintenance of property. 16. tenant to look after premises. 17. entry into premises. 18. information as to property manager. 19. duties of property manager and consequences of violation. 20. withholding essential supply or service."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant ( 2 ) where the tenant is unable to decide to whom the rent is payable during the period of tenancy agreement, the tenant may, in such case, deposit the rent with the rent authority in such manner as may be prescribed. ( 3 ) where the rent is deposited under sub - section ( 1 ) or sub - section ( 2 ), the rent authority shall enquire the case as to whom the rent is payable and pass orders as may deem fit on the basis of the facts of the case. ( 4 ) the withdrawal of rent and other charges payable, deposited rent and other charges payable and receipt for payment thereof. deposit of rent with rent authority. under sub - section ( 1 ) or sub - section ( 2 ), shall not by itself operate as an admission against the landlord or any other claim made by the tenant, if the landlord withdraws it to the extent of rent agreed upon under the te"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant ( 6 ) where the premises let out on rent becomes uninhabitable for the tenant due to an event of force majeure or the tenant is unable to reside due to occurrence of such event, the landlord shall not charge rent from the tenant until the said premises is restored by the landlord, subject to the provisions of this section, to be inhabitable : provided that where the rented premises becomes uninhabitable as specified in sub - section ( 5 ) or this sub - section and the landlord repair and maintenance of property. fails to carry out the required repairs to make it inhabitable or the said premises could not be made inhabitable, then, the security deposit and advance rent shall be refunded by the landlord to the tenant within a period of fifteen days of the expiry of the notice period, after making due deduction of liability of the ten"
+                    }
+                ],
+                "language": "English",
+                "question": "How much security deposit can a landlord collect?"
+            }
+        ]
+    },
+    {
+        "id": "2e97fd22-8334-41f2-a29c-6c8291a9d62c",
+        "title": "What are my rights as a tenant?",
+        "date": "2026-12-19 19:02:13",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "What are my rights as a tenant?",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* Chapter I, Section 1: Short title, extent and commencement\n* Chapter II, Section 5: Tenancy\n* Chapter II, Section 7: Restriction on sub-letting\n* Chapter IV, Section 12: Original tenancy agreement to be retained by landlord and tenant\n* Chapter IV, Section 19: Duties of property manager and consequences of violation of duties (Mentions property managers doing essential repairs on behalf of the landlord, giving notices regarding rent or maintenance, and helping resolve disputes)\n\n---\n\n### 2. Explanation\nAs a tenant under the framework of the Act, your rights, agreements, and restrictions involve the following:\n* **Tenancy Duration:** Every tenancy entered into after the commencement of the Act will be valid for a period agreed upon between you and the landlord, as specified in your tenancy agreement (Section 5).\n* **Tenancy Agreement:** You have the right to retain your own original copy of the signed tenancy agreement. The agreement must be signed in duplicate by both you and the landlord (Section 12).\n* **Sub-letting Restrictions:** After the Act commences, you cannot sub-let the whole or a part of the premises, nor can you transfer or assign your rights in the tenancy agreement, except by entering into a supplementary agreement with your landlord (Section 7). If a sub-tenancy is created this way, you and the landlord must jointly inform the rent authority within two months (Section 7).\n* **Property Manager Duties:** If a property manager is involved, they are responsible for collecting rent against receipts, performing essential repairs on behalf of the landlord, and helping resolve disputes between you and the landlord (Section 19).\n\n*(Note: Other general tenant rights or protections beyond these specific points were not found in the provided context.)*\n\n---\n\n### 3. What This Means for You\n* **Secure Your Copy:** Always make sure you receive and safely keep your own original, signed copy of the tenancy agreement.\n* **Agreement on Duration:** Discuss and agree upon a clear tenancy period with your landlord, which must be clearly written in your tenancy agreement.\n* **Be Cautious with Sub-letting:** Do not attempt to sub-let or transfer your rented space without a proper supplementary agreement and informing the rent authority jointly with your landlord within two months.\n* **Repairs and Receipts:** You can expect rent receipts when you pay rent, and essential repairs may be handled through a property manager on behalf of the landlord.\n\n---\n\n### 4. Important Note\nThe Model Tenancy Act is a model framework. Its applicability depends entirely on its adoption by the relevant State or Union Territory. It is officially called the \"(name of State / Union Territory) Tenancy Act\" and comes into force on such date as the respective State Government or Union Territory administration appoints by notification in the official gazette. Therefore, you must check whether your specific State or Union Territory has formally adopted this Act for these provisions to apply to you.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 19. ( 1 ) the duties of the property manager shall include the following, namely : - - ( a ) to collect rent against receipt ; ( b ) to do essential repairs on behalf of the landlord ; ( c ) to inspect the premises from time to time ; ( d ) to give notices to tenant for - - ( i ) proper maintenance of the premises ; ( ii ) delay in payment of rent ; ( iii ) revision of rent ; ( iv ) vacation of premises ; ( v ) renewal of tenancy ; ( e ) help in resolution of disputes among tenants and between landlord and tenant ; duties of property manager and consequences of violation of duties. ( f ) any other matters relating to tenancy to be acted upon only on the instructions of the landlord. ( 2 ) where the property manager acts, in contravention of the provisions of sub - section ( 1 ) or against the instructions of the landlord, the rent "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter i preliminary 1. ( 1 ) this act may be called the ( name of state / union territory ) tenancy act, 2020. ( 2 ) it extends to the whole of the state / union territory of ( name of state / union territory ) : ( 3 ) it shall come into force on such date as the state government / union territory administration may, by notification in the official gazette, appoint and different dates may be appointed for different provisions of this act. short title, extent and commencement. 2. in this act, unless the context otherwise requires, - - definitions. ( a ) \" landlord \", whether called landowner or lessor or by any other name, means a person who receives or is entitled to receive, the rent of any premises, on his own account, if the premises were let to a tenant, and shall include - - ( i ) his successor - in - interest ; and ( ii ) a trustee or guardian or receiver receiving rent for any p"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. the tenancy agreement shall be signed in duplicate by both the landlord and tenant, and one each of such original signed tenancy agreement shall be retained by the landlord and tenant. tenant. original tenancy agreement to be retained by landlord and"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    }
+                ],
+                "language": "English",
+                "question": "What are my rights as a tenant?"
+            }
+        ]
+    },
+    {
+        "id": "5833fa9a-dfd9-4754-827c-0874abbb28f4",
+        "title": "What are my rights as a tenant?",
+        "date": "2026-12-19 19:40:31",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "What are my rights as a tenant?",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* **Chapter I, Section 1:** Short title, extent and commencement\n* **Section 5(1):** Period of tenancy\n* **Chapter IV, Rights and Obligations of Landlord and Tenant:** Covering original tenancy agreements, rent payments, receipts, deposits, repairs, maintenance, care of premises, entry rules, property managers, and essential supplies (Sections 12, 13, 14, 15, 16, 17, 18, 19, and 20)\n* **Section 7:** Restriction on sub-letting\n\n### 2. Explanation\nAs a tenant under the framework, your tenancy period is valid for the duration agreed upon with your landlord in your tenancy agreement (Section 5(1)). \n\nRegarding your rights and obligations during the tenancy (Chapter IV):\n* **Care of the Premises:** You are required to take reasonable care of the property, its fittings, and fixtures. You must not intentionally or negligently damage the premises and must inform your landlord in writing about any damage (Section 16).\n* **Privacy and Entry:** A landlord or property manager can only enter your rented premises after giving you a written or electronic notice at least 24 hours in advance. Such entry is permitted for carrying out repairs, replacements, inspection of habitable states, or other specific circumstances (Section 17).\n* **Sub-letting:** You cannot sub-let the whole or part of the premises, or transfer/assign your rights, unless you enter into a supplementary agreement to the existing tenancy agreement (Section 7).\n* **General Rights:** The framework also covers areas like receiving rent receipts, depositing rent, handling repairs, managing property manager communications, and preventing the withholding of essential supplies or services.\n\n### 3. What This Means for You\nPractically, you have the right to a clear, agreed-upon tenancy duration and proper 24-hour advance notice before a landlord or property manager enters your home. You must ensure you keep the property in a reasonably habitable condition, avoid causing intentional damage, and immediately report any damages to your landlord in writing. If you wish to sub-let the property or assign your rights, you cannot do so unilaterally; it requires a supplementary agreement. Furthermore, you are entitled to proper documentation regarding rent payments and receipts.\n\n### 4. Important Note\nPlease remember that the Model Tenancy Act is a model framework and its applicability depends entirely on its adoption by the relevant State or Union Territory. Official titles and implementation dates depend on notifications issued by your specific State Government or Union Territory Administration. Information regarding detailed judicial procedures beyond the retrieved text was not found.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. original tenancy agreement to be retained by landlord and tenant. 13. rent and other charges payable and receipt for payment thereof. 14. deposit of rent with rent authority. 15. repair and maintenance of property. 16. tenant to look after premises. 17. entry into premises. 18. information as to property manager. 19. duties of property manager and consequences of violation. 20. withholding essential supply or service."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter i preliminary 1. ( 1 ) this act may be called the ( name of state / union territory ) tenancy act, 2020. ( 2 ) it extends to the whole of the state / union territory of ( name of state / union territory ) : ( 3 ) it shall come into force on such date as the state government / union territory administration may, by notification in the official gazette, appoint and different dates may be appointed for different provisions of this act. short title, extent and commencement. 2. in this act, unless the context otherwise requires, - - definitions. ( a ) \" landlord \", whether called landowner or lessor or by any other name, means a person who receives or is entitled to receive, the rent of any premises, on his own account, if the premises were let to a tenant, and shall include - - ( i ) his successor - in - interest ; and ( ii ) a trustee or guardian or receiver receiving rent for any p"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 16. during the subsistence of tenancy, the tenant shall - - ( a ) not intentionally or negligently damage the premises or permit such damage ; ( b ) inform in writing the landlord of any damage ; ( c ) take reasonable care of the premises and its contents including fitting and fixtures and keep it reasonably habitable having regard to its condition at the commencement of tenancy and the normal incidence of living. 17. ( 1 ) every landlord or the property manager may enter the premises let out on rent after serving a notice, in writing or through electronic mode, to the tenant at least twenty four hours before the time of entry under the following circumstances, namely : - - ( a ) to carry out repairs or replacement or to do or to get work done in the premises ; or ( b ) to carry out an inspection of the premises for the purpose of "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter ii tenancy 7. ( 1 ) after the commencement of this act, no tenant shall, except by entering into a supplementary agreement to the existing tenancy agreement, ( a ) sub - let whole or part of the premises held by him as a tenant ; ( b ) transfer or assign his rights in the tenancy agreement or any part thereof. ( 2 ) where the premises is sub - let upon entering into a supplementary agreement to the existing tenancy agreement as referred to in subsection ( 1 ), the landlord and tenant shall jointly inform the rent authority about the sub - tenancy within a period of two months from the date of execution of such agreement in the form specified in the restriction on sub - letting. first schedule."
+                    }
+                ],
+                "language": "English",
+                "question": "What are my rights as a tenant?"
+            }
+        ]
+    }
+]
