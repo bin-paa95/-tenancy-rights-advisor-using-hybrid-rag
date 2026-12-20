@@ -712,5 +712,52 @@
                 "question": "What are my rights as a tenant?"
             }
         ]
+    },
+    {
+        "id": "a0739b7b-c93a-4cd2-bc17-24c738f1b172",
+        "title": "What are my rights as a tenant?",
+        "date": "2026-12-20 09:05:47",
+        "role": "Tenant",
+        "messages": [
+            {
+                "role": "user",
+                "content": "What are my rights as a tenant?",
+                "language": "English",
+                "role_type": "Tenant"
+            },
+            {
+                "role": "assistant",
+                "content": "### 1. Relevant Section(s)\n* **Section 5(1):** Validity of tenancy.\n* **Section 12:** Original tenancy agreement to be retained by landlord and tenant.\n* **Chapter IV (Rights and Obligations of Landlord and Tenant):** Contains provisions regarding the division of maintenance responsibilities between the landlord and tenant.\n\n### 2. Explanation\nAs a tenant, your rights and responsibilities are structured around the tenancy agreement and the framework of the Act:\n* **Tenancy Period:** Every tenancy entered into after the commencement of the Act will be valid for a period agreed upon between you and the landlord, as specified in your tenancy agreement (Section 5(1)).\n* **Copy of Agreement:** The tenancy agreement must be signed in duplicate by both you and the landlord. You are entitled to retain one original signed copy of this agreement (Section 12).\n* **Maintenance Responsibilities:** Responsibilities for repairs and maintenance are divided between you and the landlord. Unless you both agree otherwise in your tenancy agreement, the landlord is responsible for repairs under Part A, and you are responsible for matters falling under Part B. \n\n### 3. What This Means for You\n* **Secure Your Agreement:** Make sure you receive and safely keep your own original signed copy of the tenancy agreement. This document protects your agreed-upon tenancy period.\n* **Know Your Repair Duties:** Check your tenancy agreement carefully to understand which maintenance tasks are your responsibility and which fall on the landlord. If nothing specific is written in the agreement, the default division between Part A (landlord) and Part B (tenant) applies.\n\n### 4. Important Note\n* **Model Framework Applicability:** The Model Tenancy Act is a model framework. Its applicability depends entirely on its formal adoption by your specific State or Union Territory. \n* **Missing Information:** The retrieved context does not provide a complete list of all tenant rights (such as specific protections against eviction or detailed rent control rules), as those specific details are not available in the provided text.",
+                "sources": [
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 19. ( 1 ) the duties of the property manager shall include the following, namely : - - ( a ) to collect rent against receipt ; ( b ) to do essential repairs on behalf of the landlord ; ( c ) to inspect the premises from time to time ; ( d ) to give notices to tenant for - - ( i ) proper maintenance of the premises ; ( ii ) delay in payment of rent ; ( iii ) revision of rent ; ( iv ) vacation of premises ; ( v ) renewal of tenancy ; ( e ) help in resolution of disputes among tenants and between landlord and tenant ; duties of property manager and consequences of violation of duties. ( f ) any other matters relating to tenancy to be acted upon only on the instructions of the landlord. ( 2 ) where the property manager acts, in contravention of the provisions of sub - section ( 1 ) or against the instructions of the landlord, the rent "
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "and the tenant shall not be entitled to any relief under the provisions of this act. 5. ( 1 ) every tenancy entered into after the commencement of this act shall be valid for a period as agreed upon between the landlord and the tenant and as specified in the tenancy agreement."
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter i preliminary 1. ( 1 ) this act may be called the ( name of state / union territory ) tenancy act, 2020. ( 2 ) it extends to the whole of the state / union territory of ( name of state / union territory ) : ( 3 ) it shall come into force on such date as the state government / union territory administration may, by notification in the official gazette, appoint and different dates may be appointed for different provisions of this act. short title, extent and commencement. 2. in this act, unless the context otherwise requires, - - definitions. ( a ) \" landlord \", whether called landowner or lessor or by any other name, means a person who receives or is entitled to receive, the rent of any premises, on his own account, if the premises were let to a tenant, and shall include - - ( i ) his successor - in - interest ; and ( ii ) a trustee or guardian or receiver receiving rent for any p"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "chapter iv rights and obligations of landlord and tenant 12. the tenancy agreement shall be signed in duplicate by both the landlord and tenant, and one each of such original signed tenancy agreement shall be retained by the landlord and tenant. tenant. original tenancy agreement to be retained by landlord and"
+                    },
+                    {
+                        "source_file": "Model-Tenancy-Act-English-02_06_2021.pdf",
+                        "section": "Not specified",
+                        "preview": "division of maintenance responsibility between the landlord and the tenants unless otherwise agreed in the tenancy agreement, the landlord shall be responsible for repairs relating to matters falling under part a and the tenant shall be responsible for matters falling under part b."
+                    }
+                ],
+                "language": "English",
+                "question": "What are my rights as a tenant?"
+            }
+        ]
     }
 ]
